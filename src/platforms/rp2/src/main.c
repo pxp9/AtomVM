@@ -44,8 +44,8 @@
 
 extern char __flash_binary_end;
 
-#define LIB_AVM ((void *) 0x10100000)
-#define MAIN_AVM ((void *) 0x10180000)
+#define LIB_AVM ((void *) 0x10130000)
+#define MAIN_AVM ((void *) 0x101B0000)
 
 #define ATOMVM_BANNER                                                   \
     "\n"                                                                \
